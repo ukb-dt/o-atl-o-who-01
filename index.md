@@ -46,6 +46,6 @@ Passengers / Info Flow
 * **Generative AI ≈ scheduling / predictive optimization** (flight plans, international routing).
 * **Embodied AI ≈ integrated system** ensuring continuous, smooth flow (minimizes perceived congestion despite extreme absolute throughput).
 
-If you like, I can **overlay this with a literal “airport map” schematic** where concourses are drawn, flow arrows represent dE/dt, and AI roles color-coded — it’ll be the **full ATL nervous system diagram**.
+If you like, I can **overlay this with a literal “[airport map](https://ukb-dt.github.io/o-atl-o-who-02/)” schematic** where concourses are drawn, flow arrows represent dE/dt, and AI roles color-coded — it’ll be the **full ATL nervous system diagram**.
 
 Do you want me to do that next?
